@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369914415212",
+    "project_id": "fortaleza-leads-v2",
+    "storage_bucket": "fortaleza-leads-v2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369914415212:android:fd0a7c5388b930741cb049",
+        "android_client_info": {
+          "package_name": "com.example.leads_fortaleza_v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLbNDB63s5tuc8rXlXmz7so2mgga5nXkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
